@@ -1,9 +1,0 @@
-{
-  "mcp": {
-    "android-studio": {
-      "type": "local",
-      "command": ["python3", "C:\Users\caspe\Documents\android-studio-mcp.py"],
-      "enabled": true
-    }
-  }
-}
