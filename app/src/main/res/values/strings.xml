@@ -1,0 +1,52 @@
+<resources>
+    <string name="app_name">EmuLoader</string>
+    <string name="emulators_available">%1$d Emulators Available</string>
+    <string name="detail_version">Version: %1$s</string>
+    <string name="status_installed">Status: Installed</string>
+    <string name="status_not_installed">Status: Not Installed</string>
+    <string name="status_installed_short">Installed</string>
+    <string name="status_not_installed_short">Not Installed</string>
+    <string name="toast_installing">Downloading %1$s…</string>
+    <string name="toast_checking_updates">Checking updates for %1$s…</string>
+    <string name="btn_install">Install</string>
+    <string name="btn_check_updates">Check Updates</string>
+    <string name="btn_install_all">Install All Missing</string>
+    <string name="btn_batch_update">Batch Update</string>
+    <string name="toast_installing_all">Installing all missing emulators…</string>
+    <string name="toast_batch_updating">Updating installed emulators…</string>
+    <string name="toast_all_installed">All emulators are already installed!</string>
+    <string name="toast_none_installed">No emulators are installed to update!</string>
+    <string name="filter_console_hint">Filter by Console</string>
+    <string name="console_all">All Consoles</string>
+    <string name="badge_recommended">★ Recommended</string>
+    <string name="badge_alternative">◆ Alternative</string>
+
+    <!-- Settings Dialog -->
+    <string name="settings_title">QoL Settings</string>
+    <string name="theme_mode_title">Display Mode</string>
+    <string name="theme_system">System Default</string>
+    <string name="theme_light">Light Mode</string>
+    <string name="theme_dark">Dark Mode</string>
+    <string name="color_theme_title">Color Palette</string>
+    <string name="color_default">Default Purple</string>
+    <string name="color_crimson">Smooth Crimson</string>
+    <string name="color_forest">Forest Green</string>
+    <string name="color_custom">Custom Color</string>
+    <string name="color_picker_title">Select Custom Accent Color</string>
+    <string name="ui_scale_header">UI Scale</string>
+    <string name="ui_scale_title">Scale: %1$d%%</string>
+    <string name="storage_cache">Storage &amp; Cache</string>
+    <string name="clear_cache">Clear Downloaded APK Cache</string>
+    <string name="cache_cleared">Cleared %1$d KB of cached APKs</string>
+    <string name="notifications_title">Download Notifications</string>
+    <string name="notifications_summary">Send system notification upon completion</string>
+    <string name="sound_title">Sound Alerts</string>
+    <string name="sound_summary">Play audio chime when download finishes</string>
+
+    <!-- Notifications -->
+    <string name="notification_channel_name">Emulator Downloads</string>
+    <string name="notification_channel_desc">Notifications for completed emulator setup downloads</string>
+    <string name="download_complete_title">Download Finished</string>
+    <string name="download_complete_msg">%1$s is ready to use!</string>
+    <string name="close">Close</string>
+</resources>

@@ -1,0 +1,75 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme (Night Mode). -->
+    <style name="Theme.AYNThorEmulatorSetup" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/purple_200</item>
+        <item name="colorPrimaryVariant">@color/purple_700</item>
+        <item name="colorOnPrimary">@color/black</item>
+        <item name="colorSecondary">@color/teal_200</item>
+        <item name="colorSecondaryVariant">@color/teal_200</item>
+        <item name="colorOnSecondary">@color/black</item>
+        <item name="android:statusBarColor">?attr/colorPrimaryVariant</item>
+    </style>
+
+    <!-- Smooth Crimson Theme (Night) -->
+    <style name="Theme.AYNThorEmulatorSetup.Crimson" parent="Theme.AYNThorEmulatorSetup">
+        <item name="colorPrimary">#EF5350</item>
+        <item name="colorPrimaryVariant">@color/crimson_primary</item>
+        <item name="colorSecondary">#E53935</item>
+    </style>
+
+    <!-- Forest Green Theme (Night) -->
+    <style name="Theme.AYNThorEmulatorSetup.Forest" parent="Theme.AYNThorEmulatorSetup">
+        <item name="colorPrimary">#66BB6A</item>
+        <item name="colorPrimaryVariant">@color/forest_primary</item>
+        <item name="colorSecondary">#43A047</item>
+    </style>
+
+    <!-- Electric Blue Theme (Night) -->
+    <style name="Theme.AYNThorEmulatorSetup.Blue" parent="Theme.AYNThorEmulatorSetup">
+        <item name="colorPrimary">#42A5F5</item>
+        <item name="colorPrimaryVariant">@color/blue_primary</item>
+        <item name="colorSecondary">#2196F3</item>
+    </style>
+
+    <!-- Sunset Orange Theme (Night) -->
+    <style name="Theme.AYNThorEmulatorSetup.Orange" parent="Theme.AYNThorEmulatorSetup">
+        <item name="colorPrimary">#FF7043</item>
+        <item name="colorPrimaryVariant">@color/orange_primary</item>
+        <item name="colorSecondary">#FF5722</item>
+    </style>
+
+    <!-- Hot Pink Theme (Night) -->
+    <style name="Theme.AYNThorEmulatorSetup.Pink" parent="Theme.AYNThorEmulatorSetup">
+        <item name="colorPrimary">#EC407A</item>
+        <item name="colorPrimaryVariant">@color/pink_primary</item>
+        <item name="colorSecondary">#E91E63</item>
+    </style>
+
+    <!-- Neon Cyan Theme (Night) -->
+    <style name="Theme.AYNThorEmulatorSetup.Cyan" parent="Theme.AYNThorEmulatorSetup">
+        <item name="colorPrimary">#26C6DA</item>
+        <item name="colorPrimaryVariant">@color/cyan_primary</item>
+        <item name="colorSecondary">#00BCD4</item>
+    </style>
+
+    <!-- Golden Amber Theme (Night) -->
+    <style name="Theme.AYNThorEmulatorSetup.Amber" parent="Theme.AYNThorEmulatorSetup">
+        <item name="colorPrimary">#FFCA28</item>
+        <item name="colorPrimaryVariant">@color/amber_primary</item>
+        <item name="colorSecondary">#FFC107</item>
+    </style>
+
+    <!-- Deep Violet Theme (Night) -->
+    <style name="Theme.AYNThorEmulatorSetup.Violet" parent="Theme.AYNThorEmulatorSetup">
+        <item name="colorPrimary">#7E57C2</item>
+        <item name="colorPrimaryVariant">@color/violet_primary</item>
+        <item name="colorSecondary">#673AB7</item>
+    </style>
+
+    <!-- Lime Green Theme (Night) -->
+    <style name="Theme.AYNThorEmulatorSetup.Lime" parent="Theme.AYNThorEmulatorSetup">
+        <item name="colorPrimary">#9CCC65</item>
+        <item name="colorPrimaryVariant">@color/lime_primary</item>
+        <item name="colorSecondary">#8BC34A</item>
+    </style>
+</resources>
